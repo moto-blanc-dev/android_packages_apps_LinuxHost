@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 Mainline Linux Android Bridge Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Linux 应用</string>
+    <string name="service_channel_name">Linux 应用</string>
+    <string name="service_notification_title">Linux 应用</string>
+    <string name="search_hint">搜索应用</string>
+    <string name="clear_search">清除搜索</string>
+    <string name="empty_apps">暂无可用应用</string>
+    <string name="action_open_in_window">在窗口中打开</string>
+    <string name="action_pin_to_home">固定到主屏幕</string>
+    <string name="action_app_settings">应用设置</string>
+    <string name="action_global_settings">全局设置</string>
+    <string name="action_back">返回</string>
+    <string name="setting_touch_input">触控模式</string>
+    <string name="setting_back_key">返回键</string>
+    <string name="back_action_nav_back">后退</string>
+    <string name="back_action_esc">Esc</string>
+    <string name="back_action_alt_left">Alt+←</string>
+    <string name="mode_follow_global">跟随全局</string>
+    <string name="mode_touch">触控</string>
+    <string name="mode_pointer">指针</string>
+    <string name="setting_allow_xwayland">允许 XWayland</string>
+    <string name="setting_tap_reopen_keyboard">轻点重呼键盘</string>
+    <string name="setting_launch_args">启动参数</string>
+    <string name="hint_launch_args">--flag value</string>
+    <string name="setting_env_vars">环境变量</string>
+    <string name="hint_env_vars">KEY=VALUE</string>
+    <string name="error_env_format">每行请使用 KEY=VALUE 格式</string>
+    <string name="error_env_key">无效变量名：%1$s</string>
+    <string name="error_env_reserved">不允许修改 %1$s</string>
+    <string name="option_off">关闭</string>
+    <string name="option_on">开启</string>
+    <string name="launch_failed">无法打开应用</string>
+    <string name="pin_not_supported">当前桌面不支持固定快捷方式</string>
+</resources>

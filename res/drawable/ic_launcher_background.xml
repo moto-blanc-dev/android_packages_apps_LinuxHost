@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 Mainline Linux Android Bridge Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean Material 3 white adaptive canvas -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,0h108v108H0z" />
+    <!-- Back floating window card (MD3 Primary-70 container) -->
+    <path
+        android:fillColor="#8AB4F8"
+        android:pathData="M46,30H71A9,9 0 0,1 80,39V56A9,9 0 0,1 71,65H46A9,9 0 0,1 37,56V39A9,9 0 0,1 46,30Z" />
+    <!-- Back window titlebar accent strip (MD3 Primary) -->
+    <path
+        android:fillColor="#4D84E9"
+        android:pathData="M46,30H71A9,9 0 0,1 80,39V40.5H37V39A9,9 0 0,1 46,30Z" />
+</vector>

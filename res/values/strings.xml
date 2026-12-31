@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 Mainline Linux Android Bridge Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Linux Apps</string>
+    <string name="service_channel_name">Linux apps</string>
+    <string name="service_notification_title">Linux apps</string>
+    <string name="search_hint">Search apps</string>
+    <string name="clear_search">Clear search</string>
+    <string name="empty_apps">No apps available</string>
+    <string name="action_open_in_window">Open in window</string>
+    <string name="action_pin_to_home">Pin to Home screen</string>
+    <string name="action_app_settings">App settings</string>
+    <string name="action_global_settings">Global settings</string>
+    <string name="action_back">Back</string>
+    <string name="setting_touch_input">Touch input</string>
+    <string name="setting_back_key">Back key</string>
+    <string name="back_action_nav_back">Back</string>
+    <string name="back_action_esc">Esc</string>
+    <string name="back_action_alt_left">Alt+←</string>
+    <string name="mode_follow_global">Global</string>
+    <string name="mode_touch">Touch</string>
+    <string name="mode_pointer">Pointer</string>
+    <string name="setting_allow_xwayland">Allow XWayland</string>
+    <string name="setting_tap_reopen_keyboard">Tap to reopen keyboard</string>
+    <string name="setting_launch_args">Launch arguments</string>
+    <string name="hint_launch_args">--flag value</string>
+    <string name="setting_env_vars">Environment variables</string>
+    <string name="hint_env_vars">KEY=VALUE</string>
+    <string name="error_env_format">Use KEY=VALUE format (one per line)</string>
+    <string name="error_env_key">Invalid variable name: %1$s</string>
+    <string name="error_env_reserved">Cannot override %1$s</string>
+    <string name="option_off">Off</string>
+    <string name="option_on">On</string>
+    <string name="launch_failed">Unable to open app</string>
+    <string name="pin_not_supported">Home screen shortcuts are unavailable</string>
+</resources>

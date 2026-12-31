@@ -1,0 +1,93 @@
+//
+// Copyright (C) 2026 Mainline Linux Android Bridge Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "LinuxHost",
+    package_name: "com.android.linuxhost",
+
+    srcs: [
+        "src/**/*.java",
+        "src/**/*.kt",
+    ],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+
+    platform_apis: true,
+    privileged: true,
+    system_ext_specific: true,
+    certificate: "platform",
+
+    jni_libs: ["liblinux_host_jni"],
+    use_embedded_native_libs: true,
+
+    kotlincflags: [
+        "-Xjvm-default=all",
+    ],
+
+    static_libs: [
+        "androidx.activity_activity",
+        "androidx.activity_activity-compose",
+        "androidx.annotation_annotation",
+        "androidx.appcompat_appcompat",
+        "androidx.compose.animation_animation",
+        "androidx.compose.foundation_foundation",
+        "androidx.compose.foundation_foundation-layout",
+        "androidx.compose.material_material-icons-core",
+        "androidx.compose.material3_material3",
+        "androidx.compose.runtime_runtime",
+        "androidx.compose.ui_ui",
+        "androidx.compose.ui_ui-graphics",
+        "androidx.compose.ui_ui-text",
+        "androidx.compose.ui_ui-unit",
+        "androidx.core_core",
+        "androidx.core_core-ktx",
+        "com.google.android.material_material",
+        "kotlin-stdlib",
+    ],
+
+    optimize: {
+        enabled: false,
+    },
+}
+
+cc_library_shared {
+    name: "liblinux_host_jni",
+    system_ext_specific: true,
+
+    srcs: [
+        "jni/linux_host_jni.cpp",
+        "jni/swapchain_renderer.cpp",
+        "jni/wm_socket_client.cpp",
+    ],
+
+    shared_libs: [
+        "libandroid",
+        "libcutils",
+        "liblog",
+        "libnativewindow",
+        "libsync",
+    ],
+
+    header_libs: [
+        "jni_headers",
+        "libcutils_headers",
+        "libnativebase_headers",
+        "libnativewindow_headers",
+        "minigbm_headers",
+    ],
+
+    cflags: [
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-unused-parameter",
+        "-DLOG_TAG=\"LinuxHostJni\"",
+    ],
+}
